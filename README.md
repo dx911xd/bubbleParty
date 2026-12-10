@@ -6,7 +6,7 @@
 
 ## 在线游玩
 
-**在线试玩：<https://LJYIC.github.io/bubble-party/>**
+**在线试玩：<https://dx911xd.github.io/bubbleParty/>**
 
 > 首次部署可能需要等待 1–2 分钟。
 
